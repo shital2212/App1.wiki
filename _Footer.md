@@ -1,0 +1,1 @@
+This page is available only for information purpose.
